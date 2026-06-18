@@ -2,172 +2,141 @@
 
 > Target: Mid-level Frontend / Full-stack engineer interviews
 > Language: JavaScript / TypeScript
-> Total: ~50 problems across 8 categories
+> Total: 50 problems — Easy 40 (80%) · Medium 10 (20%) · Hard 0
 
 ---
 
-## Difficulty Distribution
+---
 
-| Level | Count | Why |
+## Category Breakdown — 50 Problems
+
+### 1. Array & Two Pointers — 8 problems (7 Easy / 1 Medium)
+> Builds: index manipulation, in-place operations, search patterns
+
+| # | Problem | Difficulty |
 |---|---|---|
-| Easy | 20 | Build pattern recognition, get fluent with syntax |
-| Medium | 28 | This is what mid-level interviews actually test |
-| Hard | 2 | Exposure only — rare in frontend interviews |
+| 1 | Two Sum | Easy |
+| 26 | Remove Duplicates from Sorted Array | Easy |
+| 27 | Remove Element | Easy |
+| 121 | Best Time to Buy and Sell Stock | Easy |
+| 167 | Two Sum II | Easy |
+| 217 | Contains Duplicate | Easy |
+| 283 | Move Zeroes | Easy |
+| 11 | Container With Most Water | **Medium** |
 
 ---
 
-## Category Breakdown
+### 2. HashMap & Set — 6 problems (5 Easy / 1 Medium)
+> Builds: O(1) lookup, frequency counting, deduplication
 
-### 1. Array & Two Pointers — 10 problems
-> Builds: index manipulation, in-place operations, sliding window foundation
-
-| # | Problem | Difficulty | Key Pattern |
-|---|---|---|---|
-| 1 | Two Sum | Easy | HashMap lookup |
-| 26 | Remove Duplicates from Sorted Array | Easy | Two pointers |
-| 27 | Remove Element | Easy | Two pointers |
-| 167 | Two Sum II | Easy | Two pointers |
-| 11 | Container With Most Water | Medium | Two pointers |
-| 15 | 3Sum | Medium | Sort + two pointers |
-| 16 | 3Sum Closest | Medium | Sort + two pointers |
-| 18 | 4Sum | Medium | Sort + two pointers |
-| 31 | Next Permutation | Medium | In-place array |
-| 238 | Product of Array Except Self | Medium | Prefix product |
+| # | Problem | Difficulty |
+|---|---|---|
+| 242 | Valid Anagram | Easy |
+| 349 | Intersection of Two Arrays | Easy |
+| 350 | Intersection of Two Arrays II | Easy |
+| 387 | First Unique Character in a String | Easy |
+| 409 | Longest Palindrome | Easy |
+| 49 | Group Anagrams | **Medium** |
 
 ---
 
-### 2. HashMap & Set — 6 problems
-> Builds: O(1) lookup thinking, frequency counting, deduplication
+### 3. Stack — 6 problems (5 Easy / 1 Medium)
+> Builds: LIFO thinking, bracket matching, undo/redo logic
 
-| # | Problem | Difficulty | Key Pattern |
-|---|---|---|---|
-| 1 | Two Sum | Easy | Classic HashMap |
-| 217 | Contains Duplicate | Easy | Set |
-| 242 | Valid Anagram | Easy | Frequency map |
-| 49 | Group Anagrams | Medium | HashMap grouping |
-| 128 | Longest Consecutive Sequence | Medium | Set lookup |
-| 347 | Top K Frequent Elements | Medium | HashMap + sort |
-
----
-
-### 3. Stack & Queue — 6 problems
-> Builds: LIFO/FIFO thinking, bracket matching, monotonic stack
-
-| # | Problem | Difficulty | Key Pattern |
-|---|---|---|---|
-| 20 | Valid Parentheses | Easy | Stack |
-| 155 | Min Stack | Easy | Stack with tracking |
-| 232 | Implement Queue using Stacks | Easy | Stack simulation |
-| 150 | Evaluate Reverse Polish Notation | Medium | Stack |
-| 739 | Daily Temperatures | Medium | Monotonic stack |
-| 84 | Largest Rectangle in Histogram | Hard | Monotonic stack |
+| # | Problem | Difficulty |
+|---|---|---|
+| 20 | Valid Parentheses | Easy |
+| 155 | Min Stack | Easy |
+| 225 | Implement Stack using Queues | Easy |
+| 232 | Implement Queue using Stacks | Easy |
+| 496 | Next Greater Element I | Easy |
+| 739 | Daily Temperatures | **Medium** |
 
 ---
 
-### 4. Sliding Window — 5 problems
-> Builds: substring/subarray problems, dynamic window size
+### 4. Sliding Window — 5 problems (4 Easy / 1 Medium)
+> Builds: substring/subarray problems, dynamic window
 
-| # | Problem | Difficulty | Key Pattern |
-|---|---|---|---|
-| 643 | Maximum Average Subarray I | Easy | Fixed window |
-| 3 | Longest Substring Without Repeating | Medium | Dynamic window + Set |
-| 424 | Longest Repeating Character Replacement | Medium | Window + frequency |
-| 567 | Permutation in String | Medium | Fixed window + map |
-| 76 | Minimum Window Substring | Hard | Dynamic window |
-
----
-
-### 5. Linked List — 6 problems
-> Builds: pointer manipulation, fast/slow pointers, in-place reversal
-
-| # | Problem | Difficulty | Key Pattern |
-|---|---|---|---|
-| 206 | Reverse Linked List | Easy | Iterative + recursive |
-| 21 | Merge Two Sorted Lists | Easy | Two pointers |
-| 141 | Linked List Cycle | Easy | Fast/slow pointers |
-| 142 | Linked List Cycle II | Medium | Fast/slow pointers |
-| 19 | Remove Nth Node From End | Medium | Two pointers |
-| 143 | Reorder List | Medium | Find middle + reverse |
+| # | Problem | Difficulty |
+|---|---|---|
+| 209 | Minimum Size Subarray Sum (fixed) | Easy |
+| 219 | Contains Duplicate II | Easy |
+| 485 | Max Consecutive Ones | Easy |
+| 643 | Maximum Average Subarray I | Easy |
+| 3 | Longest Substring Without Repeating Characters | **Medium** |
 
 ---
 
-### 6. Binary Tree / DFS / BFS — 8 problems
-> Builds: recursion thinking, tree traversal, level-by-level processing
+### 5. Linked List — 6 problems (6 Easy / 0 Medium)
+> Builds: pointer manipulation, fast/slow pointers
 
-| # | Problem | Difficulty | Key Pattern |
-|---|---|---|---|
-| 104 | Maximum Depth of Binary Tree | Easy | DFS recursion |
-| 226 | Invert Binary Tree | Easy | DFS recursion |
-| 543 | Diameter of Binary Tree | Easy | DFS with global var |
-| 102 | Binary Tree Level Order Traversal | Medium | BFS queue |
-| 200 | Number of Islands | Medium | DFS on grid |
-| 133 | Clone Graph | Medium | BFS + HashMap |
-| 235 | Lowest Common Ancestor of BST | Medium | BST property |
-| 98 | Validate Binary Search Tree | Medium | DFS with bounds |
+| # | Problem | Difficulty |
+|---|---|---|
+| 21 | Merge Two Sorted Lists | Easy |
+| 83 | Remove Duplicates from Sorted List | Easy |
+| 141 | Linked List Cycle | Easy |
+| 160 | Intersection of Two Linked Lists | Easy |
+| 206 | Reverse Linked List | Easy |
+| 876 | Middle of the Linked List | Easy |
 
 ---
 
-### 7. Dynamic Programming — 6 problems
-> Builds: breaking problems into subproblems, memoization
+### 6. Binary Tree / DFS / BFS — 8 problems (7 Easy / 1 Medium)
+> Builds: recursion, tree traversal, DOM tree thinking
 
-| # | Problem | Difficulty | Key Pattern |
-|---|---|---|---|
-| 70 | Climbing Stairs | Easy | 1D DP |
-| 746 | Min Cost Climbing Stairs | Easy | 1D DP |
-| 198 | House Robber | Medium | 1D DP |
-| 213 | House Robber II | Medium | 1D DP circular |
-| 5 | Longest Palindromic Substring | Medium | 2D DP / expand |
-| 322 | Coin Change | Medium | 1D DP unbounded |
-
----
-
-### 8. String — 3 problems
-> Builds: string manipulation, pattern matching
-
-| # | Problem | Difficulty | Key Pattern |
-|---|---|---|---|
-| 125 | Valid Palindrome | Easy | Two pointers |
-| 271 | Encode and Decode Strings | Medium | String design |
-| 424 | Longest Repeating Character Replacement | Medium | Sliding window |
+| # | Problem | Difficulty |
+|---|---|---|
+| 94 | Binary Tree Inorder Traversal | Easy |
+| 100 | Same Tree | Easy |
+| 101 | Symmetric Tree | Easy |
+| 104 | Maximum Depth of Binary Tree | Easy |
+| 112 | Path Sum | Easy |
+| 226 | Invert Binary Tree | Easy |
+| 543 | Diameter of Binary Tree | Easy |
+| 102 | Binary Tree Level Order Traversal | **Medium** |
 
 ---
 
-## Suggested Order
+### 7. Dynamic Programming — 5 problems (4 Easy / 1 Medium)
+> Builds: memoization thinking (useMemo), subproblem decomposition
 
-```
-Week 1 (Days 11-13): Array + HashMap
-  → #1, #217, #242, #26, #27, #167
-
-Week 2 (Days 14-16): Stack + Sliding Window
-  → #20, #155, #3, #643, #424
-
-Week 3 (Days 17-19): Linked List
-  → #206, #21, #141, #142, #19
-
-Week 4 (Days 20-22): Tree DFS/BFS
-  → #104, #226, #102, #200, #98
-
-Week 5 (Days 23-25): Dynamic Programming
-  → #70, #746, #198, #322
-
-Week 6 (Days 26-28): Medium review + hard exposure
-  → #15, #76, #84, #128, #347
-```
+| # | Problem | Difficulty |
+|---|---|---|
+| 70 | Climbing Stairs | Easy |
+| 118 | Pascal's Triangle | Easy |
+| 338 | Counting Bits | Easy |
+| 746 | Min Cost Climbing Stairs | Easy |
+| 198 | House Robber | **Medium** |
 
 ---
 
-## What Each Category Builds for Frontend Interviews
+### 8. String — 6 problems (5 Easy / 1 Medium)
+> Builds: string manipulation, input validation, parsing
 
-| Category | Why Frontend Interviewers Ask |
-|---|---|
-| Array / Two Pointers | DOM list manipulation, virtual list, diff algorithms |
-| HashMap | Caching, deduplication, frequency counting in UI logic |
-| Stack | Undo/redo, bracket matching, call stack understanding |
-| Sliding Window | Performance optimization, debounce/throttle logic |
-| Linked List | Understanding JS event loop queue, React fiber architecture |
-| Tree / DFS / BFS | DOM tree traversal, component tree, React reconciler |
-| Dynamic Programming | Memoization (useMemo), optimization problems |
-| String | Input validation, parsing, search |
+| # | Problem | Difficulty |
+|---|---|---|
+| 13 | Roman to Integer | Easy |
+| 14 | Longest Common Prefix | Easy |
+| 125 | Valid Palindrome | Easy |
+| 344 | Reverse String | Easy |
+| 541 | Reverse String II | Easy |
+| 5 | Longest Palindromic Substring | **Medium** |
+
+---
+
+## Suggested Schedule
+
+> 1–2 problems per day. Understanding > speed.
+> 50 problems ÷ 1.5 per day ≈ 5–6 weeks
+
+| Week | Category | Problems |
+|---|---|---|
+| Week 1 | Array + HashMap | #1, #26, #121, #217, #242, #349, #387, #409 |
+| Week 2 | Stack + Sliding Window | #20, #155, #232, #485, #643, #3, #219 |
+| Week 3 | Linked List | #206, #21, #83, #141, #160, #876 |
+| Week 4 | Tree DFS/BFS | #104, #226, #100, #101, #543, #94, #112, #102 |
+| Week 5 | DP + String | #70, #746, #118, #198, #125, #344, #13, #14 |
+| Week 6 | Medium review + remaining | #11, #49, #739, #5, #209, #167, #496 |
 
 ---
 
@@ -175,11 +144,55 @@ Week 6 (Days 26-28): Medium review + hard exposure
 
 | # | Problem | Category | Difficulty | Status | Date |
 |---|---|---|---|---|---|
-| 1 | Two Sum | HashMap | Easy | ⬜ | |
+| 1 | Two Sum | HashMap/Array | Easy | ⬜ | |
+| 11 | Container With Most Water | Array | Medium | ⬜ | |
+| 13 | Roman to Integer | String | Easy | ⬜ | |
+| 14 | Longest Common Prefix | String | Easy | ⬜ | |
 | 20 | Valid Parentheses | Stack | Easy | ⬜ | |
-| 26 | Remove Duplicates | Array | Easy | ⬜ | |
-| 104 | Max Depth of Binary Tree | Tree | Easy | ⬜ | |
+| 21 | Merge Two Sorted Lists | Linked List | Easy | ⬜ | |
+| 26 | Remove Duplicates from Sorted Array | Array | Easy | ⬜ | |
+| 27 | Remove Element | Array | Easy | ⬜ | |
+| 49 | Group Anagrams | HashMap | Medium | ⬜ | |
+| 70 | Climbing Stairs | DP | Easy | ⬜ | |
+| 83 | Remove Duplicates from Sorted List | Linked List | Easy | ⬜ | |
+| 94 | Binary Tree Inorder Traversal | Tree | Easy | ⬜ | |
+| 100 | Same Tree | Tree | Easy | ⬜ | |
+| 101 | Symmetric Tree | Tree | Easy | ⬜ | |
+| 102 | Binary Tree Level Order Traversal | Tree | Medium | ⬜ | |
+| 104 | Maximum Depth of Binary Tree | Tree | Easy | ⬜ | |
+| 112 | Path Sum | Tree | Easy | ⬜ | |
+| 118 | Pascal's Triangle | DP | Easy | ⬜ | |
+| 121 | Best Time to Buy and Sell Stock | Array | Easy | ⬜ | |
+| 125 | Valid Palindrome | String | Easy | ⬜ | |
+| 141 | Linked List Cycle | Linked List | Easy | ⬜ | |
+| 155 | Min Stack | Stack | Easy | ⬜ | |
+| 160 | Intersection of Two Linked Lists | Linked List | Easy | ⬜ | |
+| 167 | Two Sum II | Array | Easy | ⬜ | |
+| 198 | House Robber | DP | Medium | ⬜ | |
 | 206 | Reverse Linked List | Linked List | Easy | ⬜ | |
-| ... | | | | | |
+| 209 | Minimum Size Subarray Sum | Sliding Window | Easy | ⬜ | |
+| 217 | Contains Duplicate | Array | Easy | ⬜ | |
+| 219 | Contains Duplicate II | Sliding Window | Easy | ⬜ | |
+| 225 | Implement Stack using Queues | Stack | Easy | ⬜ | |
+| 226 | Invert Binary Tree | Tree | Easy | ⬜ | |
+| 232 | Implement Queue using Stacks | Stack | Easy | ⬜ | |
+| 242 | Valid Anagram | HashMap | Easy | ⬜ | |
+| 283 | Move Zeroes | Array | Easy | ⬜ | |
+| 338 | Counting Bits | DP | Easy | ⬜ | |
+| 344 | Reverse String | String | Easy | ⬜ | |
+| 349 | Intersection of Two Arrays | HashMap | Easy | ⬜ | |
+| 350 | Intersection of Two Arrays II | HashMap | Easy | ⬜ | |
+| 387 | First Unique Character in a String | HashMap | Easy | ⬜ | |
+| 409 | Longest Palindrome | HashMap | Easy | ⬜ | |
+| 3 | Longest Substring Without Repeating | Sliding Window | Medium | ⬜ | |
+| 496 | Next Greater Element I | Stack | Easy | ⬜ | |
+| 5 | Longest Palindromic Substring | String | Medium | ⬜ | |
+| 541 | Reverse String II | String | Easy | ⬜ | |
+| 543 | Diameter of Binary Tree | Tree | Easy | ⬜ | |
+| 643 | Maximum Average Subarray I | Sliding Window | Easy | ⬜ | |
+| 70 | Climbing Stairs | DP | Easy | ⬜ | |
+| 739 | Daily Temperatures | Stack | Medium | ⬜ | |
+| 746 | Min Cost Climbing Stairs | DP | Easy | ⬜ | |
+| 876 | Middle of the Linked List | Linked List | Easy | ⬜ | |
 
 > ⬜ Not started · 🟡 Attempted · ✅ Solved · 🔁 Need review
